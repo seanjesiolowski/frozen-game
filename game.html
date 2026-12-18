@@ -199,9 +199,9 @@
             "img/three.jpg", // Wikipedia image uploaded by BrookTheHumming
             "img/two.jpg" // Wikipedia image uploaded by BrookTheHumming
         ];
-        const matchGoal = srcArray.length; // Number of unique images to match
-        const srcArrayDouble = srcArray.concat(srcArray); // Duplicate the array for pairs
-        const srcArrayDoubleShuffled = srcArrayDouble.sort(() => Math.random() - 0.5); // Shuffle the array
+        const matchGoal = srcArray.length; // number of unique images to match
+        const srcArrayDouble = srcArray.concat(srcArray); // duplicate the array for pairs
+        const srcArrayDoubleShuffled = srcArrayDouble.sort(() => Math.random() - 0.5); // shuffle the array
 
         // Assign images to elements
         const elements = document.querySelectorAll('.getsImg');
